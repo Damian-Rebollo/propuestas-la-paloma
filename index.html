@@ -203,6 +203,42 @@
     @keyframes sube { 0% { opacity: 0; transform: translateY(0); } 15% { opacity: 1; } 100% { opacity: 0; transform: translateY(-160px); } }
     .pv-brasa .titulo { position: absolute; left: 1.2rem; top: 1rem; font-family: Impact, "Anton", sans-serif; text-transform: uppercase; font-size: 2.4rem; line-height: .9; color: #f4efe8; letter-spacing: .02em; }
 
+    /* Diario */
+    .pv-diario { background: #f3efe6; color: #151412; }
+    .pv-diario .cab { position: absolute; left: 1.2rem; right: 1.2rem; top: .9rem; padding-bottom: .35rem; border-bottom: 3px double #151412; text-align: center; font-family: "Old English Text MT", "UnifrakturMaguntia", Georgia, serif; font-size: 1.9rem; line-height: 1; }
+    .pv-diario .cols { position: absolute; left: 1.2rem; right: 1.2rem; top: 4rem; bottom: 2.6rem; display: grid; grid-template-columns: 2fr 1fr; gap: .9rem; }
+    .pv-diario .col { background: repeating-linear-gradient(#151412 0 2px, transparent 2px 9px); opacity: .25; }
+    .pv-diario .col.foto { background: radial-gradient(circle, rgba(21, 20, 18, .5) 1px, transparent 1.4px) 0 0 / 5px 5px, #d6cfc0; opacity: 1; }
+    .pv-diario .cinta { position: absolute; left: 0; right: 0; bottom: 0; height: 1.6rem; overflow: hidden; background: #151412; }
+    .pv-diario .cinta span { position: absolute; top: 0; left: 0; display: block; white-space: nowrap; color: #f3efe6; font: 600 .62rem/1.6rem ui-monospace, monospace; letter-spacing: .12em; }
+    .anim .pv-diario .cinta span { animation: cinta 12s linear infinite; }
+    @keyframes cinta { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+    .pv-diario .rojo { position: absolute; left: 0; bottom: 0; z-index: 1; height: 1.6rem; padding: 0 .5rem; background: #b3261e; color: #fff; font: 700 .62rem/1.6rem ui-monospace, monospace; letter-spacing: .1em; }
+
+    /* Bento */
+    .pv-bento { background: #f1efea; }
+    .pv-bento .mosaico { position: absolute; inset: .8rem; display: grid; grid-template-columns: 2fr 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 7px; }
+    .pv-bento .m { border-radius: 14px; }
+    .pv-bento .m1 { grid-row: span 2; background: #18181b; display: grid; align-items: end; padding: .7rem; color: #fff; font: 800 1.35rem/1 system-ui, sans-serif; letter-spacing: -.03em; }
+    .pv-bento .m2 { background: #d8f36b; }
+    .pv-bento .m3 { background: #c9b8ff; }
+    .pv-bento .m4 { background: #ffc8a8; }
+    .pv-bento .m5 { background: #fff; }
+    .anim .pv-bento .m2 { animation: late-m 2.4s ease-in-out infinite; }
+    .anim .pv-bento .m4 { animation: late-m 2.4s ease-in-out -1.2s infinite; }
+    @keyframes late-m { 50% { transform: scale(.9); border-radius: 50%; } }
+
+    /* Dúo */
+    .pv-duo { background: #fbfaf7; }
+    .pv-duo .mitad { position: absolute; left: 0; top: 0; bottom: 0; width: 45%; display: grid; place-items: center; background: #a7b8a1; }
+    .anim .pv-duo .mitad { animation: tonos 8s ease-in-out infinite; }
+    @keyframes tonos { 33% { background: #dcae90; } 66% { background: #cfc4aa; } }
+    .pv-duo .circ { width: 70px; height: 70px; border-radius: 50%; background: rgba(255, 255, 255, .35); }
+    .anim .pv-duo .circ { animation: formas 8s cubic-bezier(.65, 0, .35, 1) infinite; }
+    @keyframes formas { 33% { border-radius: 50% 50% 0 0; } 66% { border-radius: 28%; transform: rotate(45deg) scale(.85); } }
+    .pv-duo .titulo { position: absolute; left: 52%; top: 1.4rem; font-family: Georgia, serif; font-size: 2rem; color: #1d1d1b; }
+    .pv-duo .linea { position: absolute; left: 52%; right: 1.2rem; height: 1px; background: rgba(29, 29, 27, .2); }
+
     /* ---------- Aparecer al bajar ---------- */
     .anim .reveal { opacity: 0; transform: translateY(26px); transition: opacity .9s cubic-bezier(.2, .7, .2, 1), transform .9s cubic-bezier(.2, .7, .2, 1); transition-delay: calc(var(--d, 0) * 90ms); }
     .anim .reveal.is-visible { opacity: 1; transform: none; }
@@ -379,6 +415,51 @@
             <div class="card-body">
               <h3>Brasa</h3>
               <p>Fuego, humo, letras gigantes y un menú que se enciende al pasar.</p>
+              <span class="tag nueva">Plantilla</span><span class="ver">Ver <span>→</span></span>
+            </div>
+          </a>
+        </li>
+        <li class="reveal" style="--d:5">
+          <a class="card" href="plantillas/diario/index.html">
+            <div class="preview pv-diario" aria-hidden="true">
+              <span class="cab">Diario</span>
+              <div class="cols pv-zoom"><span class="col foto"></span><span class="col"></span></div>
+              <div class="cinta"><span>Último momento · Novedad de la semana · Plato del día · Último momento · Novedad de la semana · Plato del día ·</span></div>
+              <span class="rojo">HOY</span>
+            </div>
+            <div class="card-body">
+              <h3>Diario</h3>
+              <p>Estilo periódico: titulares, columnas, teletipo y sello rojo.</p>
+              <span class="tag nueva">Plantilla</span><span class="ver">Ver <span>→</span></span>
+            </div>
+          </a>
+        </li>
+        <li class="reveal" style="--d:6">
+          <a class="card" href="plantillas/bento/index.html">
+            <div class="preview pv-bento" aria-hidden="true">
+              <div class="mosaico pv-zoom">
+                <span class="m m1">Bento</span><span class="m m2"></span><span class="m m3"></span><span class="m m4"></span><span class="m m5"></span>
+              </div>
+            </div>
+            <div class="card-body">
+              <h3>Bento</h3>
+              <p>Mosaico de tarjetas en pastel, luz que sigue al mouse y menú con filtros.</p>
+              <span class="tag nueva">Plantilla</span><span class="ver">Ver <span>→</span></span>
+            </div>
+          </a>
+        </li>
+        <li class="reveal" style="--d:7">
+          <a class="card" href="plantillas/duo/index.html">
+            <div class="preview pv-duo" aria-hidden="true">
+              <div class="mitad"><span class="circ"></span></div>
+              <span class="titulo">Dúo</span>
+              <span class="linea" style="top:5.2rem"></span>
+              <span class="linea" style="top:6.4rem"></span>
+              <span class="linea" style="top:7.6rem"></span>
+            </div>
+            <div class="card-body">
+              <h3>Dúo</h3>
+              <p>Minimalista, pantalla dividida: el panel cambia de color y forma al bajar.</p>
               <span class="tag nueva">Plantilla</span><span class="ver">Ver <span>→</span></span>
             </div>
           </a>

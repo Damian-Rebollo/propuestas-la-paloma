@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es-UY" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <script>document.documentElement.className = "js" + (matchMedia("(prefers-reduced-motion: reduce)").matches ? "" : " anim");</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Plantilla Bento · Ejemplo</title>
+  <meta name="description" content="Plantilla de ejemplo en mosaico de tarjetas para un café, bar o restaurante.">
+  <meta name="theme-color" content="#f1efea">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/base.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="../assets/motion.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="barra">
+    <nav class="pildora" aria-label="Principal">
+      <a class="marca" href="#inicio"><span class="marca-punto" aria-hidden="true"></span>Nombre</a>
+      <ul>
+        <li><a href="#menu">Menú</a></li>
+        <li><a href="#lugar">El lugar</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+      <a class="pildora-cta" href="#contacto">Reservar</a>
+    </nav>
+  </header>
+
+  <main id="contenido" class="container">
+    <!-- ============ PORTADA EN MOSAICO ============ -->
+    <section id="inicio" class="bento bento-hero" aria-labelledby="hero-titulo">
+      <div class="tile t-nombre reveal zoom" data-luz>
+        <p class="etiqueta">Tipo de local · Ciudad</p>
+        <h1 id="hero-titulo" class="split">Nombre del local</h1>
+        <p class="t-nombre-lead">Una frase corta que diga qué se come, qué se toma y por qué vale la pena venir.</p>
+        <div class="botones">
+          <a class="btn btn-claro" href="#menu">Ver el menú</a>
+          <a class="btn btn-borde" href="#contacto">Cómo llegar</a>
+        </div>
+      </div>
+
+      <div class="tile t-foto ph reveal zoom" style="--d:1" role="img" aria-label="Foto de ejemplo" data-luz>Foto</div>
+
+      <div class="tile t-abierto reveal zoom" style="--d:2" data-luz>
+        <p class="estado"><span class="estado-punto" aria-hidden="true"></span>Abierto hoy</p>
+        <p class="grande">00:00 – 00:00</p>
+        <p class="chico">Horario de ejemplo</p>
+      </div>
+
+      <div class="tile t-estrella reveal zoom" style="--d:3" data-luz>
+        <svg class="estrella" viewBox="0 0 100 100" aria-hidden="true">
+          <path d="M50 0 C56 30 70 44 100 50 C70 56 56 70 50 100 C44 70 30 56 0 50 C30 44 44 30 50 0Z"/>
+        </svg>
+        <p class="chico">Especialidad de la casa</p>
+        <p class="medio">Nombre del plato</p>
+      </div>
+
+      <div class="tile t-pedidos reveal zoom" style="--d:4" data-luz>
+        <p class="chico">Pedidos y reservas</p>
+        <p class="grande">000 000 000</p>
+      </div>
+
+      <div class="tile t-mapa mapa-ph reveal zoom" style="--d:5" role="img" aria-label="Mapa de ejemplo" data-luz>
+        <svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <rect width="400" height="200" fill="#dfe8f5"/>
+          <path d="M-10 50 L410 80 M-10 150 L410 130 M120 -10 L140 210 M290 -10 L270 210" stroke="#fff" stroke-width="14" stroke-linecap="round" fill="none"/>
+          <circle cx="330" cy="40" r="26" fill="#d8f36b" opacity=".7"/>
+        </svg>
+        <span class="pin-onda"></span>
+        <svg class="pin" viewBox="0 0 24 24" aria-hidden="true"><path fill="#18181b" d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+        <span class="mapa-etiqueta">Calle y número</span>
+      </div>
+
+      <a class="tile t-redes reveal zoom" style="--d:6" href="#contacto" data-luz>
+        <span class="chico">Seguinos</span>
+        <span class="medio">@usuario</span>
+        <span class="flecha" aria-hidden="true">↗</span>
+      </a>
+    </section>
+
+    <!-- ============ MENÚ CON FILTROS ============ -->
+    <section id="menu" class="seccion" aria-labelledby="menu-titulo">
+      <div class="seccion-cabeza">
+        <h2 id="menu-titulo" class="split">Menú</h2>
+        <div class="chips reveal" style="--d:1" role="group" aria-label="Filtrar el menú">
+          <button type="button" class="chip" data-filtro="todo" aria-pressed="true">Todo</button>
+          <button type="button" class="chip" data-filtro="c1" aria-pressed="false"><span class="punto c1" aria-hidden="true"></span>Categoría 1</button>
+          <button type="button" class="chip" data-filtro="c2" aria-pressed="false"><span class="punto c2" aria-hidden="true"></span>Categoría 2</button>
+          <button type="button" class="chip" data-filtro="c3" aria-pressed="false"><span class="punto c3" aria-hidden="true"></span>Categoría 3</button>
+          <button type="button" class="chip" data-filtro="c4" aria-pressed="false"><span class="punto c4" aria-hidden="true"></span>Bebidas</button>
+        </div>
+      </div>
+      <p class="visually-hidden" aria-live="polite" data-contador></p>
+
+      <ul class="platos reveal" data-platos>
+        <li class="plato-t" data-cat="c1"><span class="punto c1" aria-hidden="true"></span><h3>Plato</h3><p>Descripción breve del plato.</p><span class="precio">$ 000</span></li>
+        <li class="plato-t" data-cat="c1"><span class="punto c1" aria-hidden="true"></span><h3>Plato</h3><p>Descripción breve del plato.</p><span class="precio">$ 000</span></li>
+        <li class="plato-t" data-cat="c2"><span class="punto c2" aria-hidden="true"></span><h3>Plato</h3><p>Descripción breve del plato.</p><span class="precio">$ 000</span></li>
+        <li class="plato-t" data-cat="c2"><span class="punto c2" aria-hidden="true"></span><h3>Plato</h3><p>Descripción breve del plato.</p><span class="precio">$ 000</span></li>
+        <li class="plato-t" data-cat="c3"><span class="punto c3" aria-hidden="true"></span><h3>Plato</h3><p>Descripción breve del plato.</p><span class="precio">$ 000</span></li>
+        <li class="plato-t" data-cat="c3"><span class="punto c3" aria-hidden="true"></span><h3>Plato</h3><p>Descripción breve del plato.</p><span class="precio">$ 000</span></li>
+        <li class="plato-t" data-cat="c1"><span class="punto c1" aria-hidden="true"></span><h3>Plato</h3><p>Descripción breve del plato.</p><span class="precio">$ 000</span></li>
+        <li class="plato-t" data-cat="c4"><span class="punto c4" aria-hidden="true"></span><h3>Bebida</h3><p>Descripción breve.</p><span class="precio">$ 000</span></li>
+        <li class="plato-t" data-cat="c4"><span class="punto c4" aria-hidden="true"></span><h3>Bebida</h3><p>Descripción breve.</p><span class="precio">$ 000</span></li>
+        <li class="plato-t" data-cat="c2"><span class="punto c2" aria-hidden="true"></span><h3>Plato</h3><p>Descripción breve del plato.</p><span class="precio">$ 000</span></li>
+      </ul>
+    </section>
+
+    <!-- ============ EL LUGAR ============ -->
+    <section id="lugar" class="seccion" aria-labelledby="lugar-titulo">
+      <div class="seccion-cabeza">
+        <h2 id="lugar-titulo" class="split">Por qué venir</h2>
+      </div>
+      <div class="bento bento-lugar">
+        <div class="tile t-razon r1 reveal zoom" data-luz>
+          <div class="figura fig-bolas" aria-hidden="true"><span></span><span></span><span></span></div>
+          <h3>Algo que nos distingue</h3>
+          <p>Texto breve sobre la comida, la atención o el ambiente.</p>
+        </div>
+        <div class="tile t-razon r2 reveal zoom" style="--d:1" data-luz>
+          <div class="figura fig-cuadros" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+          <h3>Otra razón</h3>
+          <p>Texto breve con otro motivo para visitar el local.</p>
+        </div>
+        <div class="tile t-razon r3 reveal zoom" style="--d:2" data-luz>
+          <div class="figura fig-ola" aria-hidden="true">
+            <svg viewBox="0 0 120 40"><path d="M0 20 Q15 0 30 20 T60 20 T90 20 T120 20" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Y una más</h3>
+          <p>Texto breve, por ejemplo sobre la ubicación o las vistas.</p>
+        </div>
+        <div class="tile t-galeria ph reveal zoom" style="--d:3" role="img" aria-label="Foto de ejemplo" data-luz>Foto</div>
+      </div>
+    </section>
+
+    <!-- ============ HORARIOS Y CONTACTO ============ -->
+    <section id="contacto" class="seccion" aria-labelledby="contacto-titulo">
+      <div class="seccion-cabeza">
+        <h2 id="contacto-titulo" class="split">Visitanos</h2>
+      </div>
+      <div class="bento bento-contacto">
+        <div class="tile t-horarios reveal zoom" data-luz>
+          <h3>Horarios</h3>
+          <ul class="lista">
+            <li><span>Día</span><span>00:00 – 00:00</span></li>
+            <li><span>Día</span><span>00:00 – 00:00</span></li>
+            <li><span>Día</span><span>00:00 – 00:00</span></li>
+            <li><span>Día</span><span>Cerrado</span></li>
+          </ul>
+        </div>
+        <div class="tile t-datos reveal zoom" style="--d:1" data-luz>
+          <h3>Contacto</h3>
+          <dl>
+            <div><dt>Dirección</dt><dd>Calle y número, Ciudad</dd></div>
+            <div><dt>Teléfono</dt><dd>000 000 000</dd></div>
+            <div><dt>Redes</dt><dd>@usuario</dd></div>
+          </dl>
+        </div>
+        <div class="tile t-final reveal zoom" style="--d:2" data-luz>
+          <p class="medio">¿Venís hoy?</p>
+          <p>Escribinos o llamanos y te guardamos lugar.</p>
+          <a class="btn btn-oscuro" href="#inicio">Volver arriba <span aria-hidden="true">↑</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie container">
+    <p>Nombre del local · © <span data-year>2026</span> · Plantilla de ejemplo</p>
+  </footer>
+
+  <a class="volver" href="../../index.html#plantillas"><span aria-hidden="true">←</span> Ver todas las plantillas</a>
+
+  <script>
+    (function () {
+      var anim = document.documentElement.classList.contains("anim");
+
+      /* Luz que sigue al mouse dentro de cada mosaico */
+      if (anim && matchMedia("(hover: hover)").matches) {
+        document.querySelectorAll("[data-luz]").forEach(function (t) {
+          t.addEventListener("pointermove", function (e) {
+            var r = t.getBoundingClientRect();
+            t.style.setProperty("--mx", (e.clientX - r.left) + "px");
+            t.style.setProperty("--my", (e.clientY - r.top) + "px");
+          });
+        });
+      }
+
+      /* Filtro del menú */
+      var chips = document.querySelectorAll("[data-filtro]");
+      var platos = document.querySelectorAll("[data-platos] > li");
+      var contador = document.querySelector("[data-contador]");
+      chips.forEach(function (chip) {
+        chip.addEventListener("click", function () {
+          var f = chip.getAttribute("data-filtro");
+          chips.forEach(function (c) { c.setAttribute("aria-pressed", String(c === chip)); });
+          var n = 0;
+          platos.forEach(function (p) {
+            var ver = f === "todo" || p.getAttribute("data-cat") === f;
+            p.hidden = !ver;
+            p.classList.remove("entra");
+            if (ver) {
+              p.style.setProperty("--i", n++);
+              void p.offsetWidth; // reinicia la animación
+              p.classList.add("entra");
+            }
+          });
+          if (contador) contador.textContent = "Mostrando " + n + (n === 1 ? " opción" : " opciones");
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

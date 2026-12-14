@@ -18,7 +18,7 @@ arrecife/
 
 ## Plantillas de ejemplo
 
-En `plantillas/` hay 5 diseños genéricos, sin datos de ningún comercio, con animaciones:
+En `plantillas/` hay 8 diseños genéricos, sin datos de ningún comercio, con animaciones:
 
 | Plantilla | Estilo | Movimiento |
 |---|---|---|
@@ -27,6 +27,9 @@ En `plantillas/` hay 5 diseños genéricos, sin datos de ningún comercio, con a
 | `marea/` | Costero, azul y coral | Olas en capas, atardecer, burbujas, carrusel, pestañas verticales |
 | `cafe/` | Cafetería / panadería | Vapor de la taza, texto en círculo, íconos que se dibujan, pizarra, ticket |
 | `brasa/` | Parrilla / hamburguesería | Resplandor de fuego, humo, brasas, letras gigantes, filas que se encienden |
+| `diario/` | Periódico, papel y tinta | Cabecera gótica que entra entintada, teletipo, reglas que se dibujan, carta en columnas, sello rojo |
+| `bento/` | Mosaico de tarjetas en pastel | Mosaicos que aparecen escalonados, luz que sigue al mouse, estrella que gira, menú con filtros |
+| `duo/` | Minimalista, pantalla dividida | Panel fijo que cambia de color y forma según la sección, menú en acordeón |
 
 Todas comparten `plantillas/assets/base.css` y `plantillas/assets/motion.js`. Respetan la opción "reducir movimiento" del sistema y funcionan con teclado.
 

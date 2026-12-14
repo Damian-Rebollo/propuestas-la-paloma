@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es-UY" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <script>document.documentElement.className = "js" + (matchMedia("(prefers-reduced-motion: reduce)").matches ? "" : " anim");</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Plantilla Diario · Ejemplo</title>
+  <meta name="description" content="Plantilla de ejemplo con estilo de periódico para un restaurante o bar.">
+  <meta name="theme-color" content="#f3efe6">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/base.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="../assets/motion.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <div class="container">
+      <div class="cabecera-meta">
+        <span>Edición de temporada</span>
+        <span class="fecha" data-fecha>Fecha de hoy</span>
+        <span>Ciudad · País</span>
+      </div>
+      <p class="cabecera-nombre"><a href="#inicio">Nombre del local</a></p>
+      <div class="cabecera-lema">
+        <span class="regla" aria-hidden="true"></span>
+        <span>Cocina · Barra · Encuentros</span>
+        <span class="regla" aria-hidden="true"></span>
+      </div>
+      <nav class="secciones" aria-label="Principal">
+        <ul>
+          <li><a href="#inicio">Portada</a></li>
+          <li><a href="#menu">La carta</a></li>
+          <li><a href="#lugar">El lugar</a></li>
+          <li><a href="#avisos">Horarios</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="teletipo marquee" aria-label="Novedades">
+    <span class="teletipo-etiqueta">Último momento</span>
+    <div class="marquee-track">
+      <span>Novedad de la semana</span><span>·</span><span>Plato del día a confirmar</span><span>·</span><span>Noche especial: fecha a definir</span><span>·</span><span>Reservas por teléfono</span><span>·</span>
+      <span aria-hidden="true">Novedad de la semana</span><span aria-hidden="true">·</span><span aria-hidden="true">Plato del día a confirmar</span><span aria-hidden="true">·</span><span aria-hidden="true">Noche especial: fecha a definir</span><span aria-hidden="true">·</span><span aria-hidden="true">Reservas por teléfono</span><span aria-hidden="true">·</span>
+    </div>
+  </div>
+
+  <main id="contenido" class="container">
+    <!-- ============ PORTADA ============ -->
+    <section id="inicio" class="portada" aria-labelledby="titular">
+      <article class="nota-principal">
+        <p class="volanta reveal">Exclusivo</p>
+        <h1 id="titular" class="split">Un titular grande que cuente qué hace especial al local</h1>
+        <p class="bajada reveal" style="--d:2">Una bajada de una o dos líneas que amplíe el titular y despierte las ganas de venir.</p>
+        <figure class="foto-principal reveal zoom" style="--d:3">
+          <div class="ph trama" role="img" aria-label="Foto de ejemplo">Foto principal</div>
+          <figcaption>Epígrafe: una línea que describa la foto.</figcaption>
+        </figure>
+        <div class="cuerpo reveal" style="--d:4">
+          <p class="capitular">Primer párrafo de la nota. Contá la historia del lugar, cómo empezó y qué lo hace distinto. Un texto corto y cálido funciona mejor que uno largo.</p>
+          <p>Segundo párrafo con algún detalle más: la forma de cocinar, la música, el ambiente o lo que la gente suele pedir. Se acomoda solo en columnas.</p>
+          <p>Un cierre que invite a pasar, reservar o pedir.</p>
+        </div>
+      </article>
+
+      <aside class="breves" aria-labelledby="breves-titulo">
+        <h2 id="breves-titulo" class="breves-titulo reveal">Breves</h2>
+        <article class="breve reveal" style="--d:1">
+          <h3>Título de una novedad</h3>
+          <p>Texto corto sobre una novedad, un plato nuevo o una fecha especial.</p>
+        </article>
+        <article class="breve reveal" style="--d:2">
+          <h3>Otra noticia breve</h3>
+          <p>Texto corto con otra novedad del local.</p>
+        </article>
+        <article class="breve cita reveal" style="--d:3">
+          <p>“Una frase de un cliente o del dueño, entre comillas.”</p>
+          <p class="firma">— Nombre</p>
+        </article>
+        <a class="sello reveal zoom" style="--d:4" href="#menu">
+          <span>Ver la carta</span>
+          <span class="sello-flecha" aria-hidden="true">↓</span>
+        </a>
+      </aside>
+    </section>
+
+    <!-- ============ LA CARTA (clasificados) ============ -->
+    <section id="menu" class="carta" aria-labelledby="carta-titulo">
+      <div class="seccion-cabeza">
+        <span class="regla" aria-hidden="true"></span>
+        <h2 id="carta-titulo" class="reveal">La carta</h2>
+        <span class="regla" aria-hidden="true"></span>
+      </div>
+      <p class="seccion-nota reveal">Precios en pesos. Consultá por opciones del día.</p>
+
+      <div class="columnas">
+        <section class="rubro reveal" aria-labelledby="r1">
+          <h3 id="r1">Categoría 1</h3>
+          <ul>
+            <li><span class="item">Plato</span><span class="puntos" aria-hidden="true"></span><span class="precio">$ 000</span><small>Descripción breve del plato.</small></li>
+            <li><span class="item">Plato</span><span class="puntos" aria-hidden="true"></span><span class="precio">$ 000</span><small>Descripción breve del plato.</small></li>
+            <li><span class="item">Plato</span><span class="puntos" aria-hidden="true"></span><span class="precio">$ 000</span><small>Descripción breve del plato.</small></li>
+          </ul>
+        </section>
+        <section class="rubro reveal" style="--d:1" aria-labelledby="r2">
+          <h3 id="r2">Categoría 2</h3>
+          <ul>
+            <li><span class="item">Plato</span><span class="puntos" aria-hidden="true"></span><span class="precio">$ 000</span><small>Descripción breve del plato.</small></li>
+            <li><span class="item">Plato</span><span class="puntos" aria-hidden="true"></span><span class="precio">$ 000</span><small>Descripción breve del plato.</small></li>
+            <li><span class="item">Plato</span><span class="puntos" aria-hidden="true"></span><span class="precio">$ 000</span><small>Descripción breve del plato.</small></li>
+            <li><span class="item">Plato</span><span class="puntos" aria-hidden="true"></span><span class="precio">$ 000</span><small>Descripción breve del plato.</small></li>
+          </ul>
+        </section>
+        <section class="rubro aviso-recuadro reveal" style="--d:2" aria-labelledby="r-dia">
+          <h3 id="r-dia">Plato del día</h3>
+          <p class="dia-nombre">Nombre del plato</p>
+          <p>Descripción del plato del día.</p>
+          <p class="precio-grande">$ 000</p>
+        </section>
+        <section class="rubro reveal" style="--d:3" aria-labelledby="r3">
+          <h3 id="r3">Categoría 3</h3>
+          <ul>
+            <li><span class="item">Plato</span><span class="puntos" aria-hidden="true"></span><span class="precio">$ 000</span><small>Descripción breve del plato.</small></li>
+            <li><span class="item">Plato</span><span class="puntos" aria-hidden="true"></span><span class="precio">$ 000</span><small>Descripción breve del plato.</small></li>
+          </ul>
+        </section>
+        <section class="rubro reveal" style="--d:4" aria-labelledby="r4">
+          <h3 id="r4">Bebidas</h3>
+          <ul>
+            <li><span class="item">Bebida</span><span class="puntos" aria-hidden="true"></span><span class="precio">$ 000</span></li>
+            <li><span class="item">Bebida</span><span class="puntos" aria-hidden="true"></span><span class="precio">$ 000</span></li>
+            <li><span class="item">Bebida</span><span class="puntos" aria-hidden="true"></span><span class="precio">$ 000</span></li>
+          </ul>
+        </section>
+      </div>
+    </section>
+
+    <!-- ============ EL LUGAR ============ -->
+    <section id="lugar" class="lugar" aria-labelledby="lugar-titulo">
+      <div class="seccion-cabeza">
+        <span class="regla" aria-hidden="true"></span>
+        <h2 id="lugar-titulo" class="reveal">El lugar</h2>
+        <span class="regla" aria-hidden="true"></span>
+      </div>
+      <div class="lugar-grid">
+        <figure class="reveal from-left">
+          <div class="ph trama alta" role="img" aria-label="Foto de ejemplo">Foto</div>
+          <figcaption>Epígrafe de la foto.</figcaption>
+        </figure>
+        <blockquote class="frase reveal" style="--d:1">
+          <p>Una frase grande que resuma el espíritu del lugar.</p>
+        </blockquote>
+        <figure class="reveal from-right" style="--d:2">
+          <div class="ph trama" role="img" aria-label="Foto de ejemplo">Foto</div>
+          <figcaption>Epígrafe de la foto.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ AVISOS: HORARIOS Y CONTACTO ============ -->
+    <section id="avisos" class="avisos" aria-labelledby="avisos-titulo">
+      <div class="seccion-cabeza">
+        <span class="regla" aria-hidden="true"></span>
+        <h2 id="avisos-titulo" class="reveal">Avisos</h2>
+        <span class="regla" aria-hidden="true"></span>
+      </div>
+      <div class="avisos-grid">
+        <div class="aviso reveal">
+          <h3>Horarios</h3>
+          <table>
+            <caption class="visually-hidden">Horarios de atención</caption>
+            <tbody>
+              <tr><th scope="row">Día</th><td>00:00 – 00:00</td></tr>
+              <tr><th scope="row">Día</th><td>00:00 – 00:00</td></tr>
+              <tr><th scope="row">Día</th><td>00:00 – 00:00</td></tr>
+              <tr><th scope="row">Día</th><td>Cerrado</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div id="contacto" class="aviso reveal" style="--d:1">
+          <h3>Contacto</h3>
+          <dl class="datos">
+            <div><dt>Dirección</dt><dd>Calle y número, Ciudad</dd></div>
+            <div><dt>Teléfono</dt><dd>000 000 000</dd></div>
+            <div><dt>Redes</dt><dd>@usuario</dd></div>
+          </dl>
+        </div>
+        <div class="aviso aviso-mapa reveal" style="--d:2">
+          <h3>Cómo llegar</h3>
+          <div class="mapa-ph" role="img" aria-label="Mapa de ejemplo">
+            <svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <rect width="400" height="260" fill="#e7e1d3"/>
+              <path d="M-10 60 L410 95 M-10 190 L410 160 M110 -10 L140 270 M290 -10 L265 270" stroke="#f3efe6" stroke-width="14" fill="none"/>
+              <path d="M-10 60 L410 95 M-10 190 L410 160 M110 -10 L140 270 M290 -10 L265 270" stroke="#151412" stroke-width="1" stroke-dasharray="4 6" fill="none" opacity=".35"/>
+            </svg>
+            <span class="pin-onda"></span>
+            <svg class="pin" viewBox="0 0 24 24" aria-hidden="true"><path fill="#c8362b" d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="container">
+      <p class="pie-nombre">Nombre del local</p>
+      <p>Fin de la edición · © <span data-year>2026</span> · Plantilla de ejemplo</p>
+    </div>
+  </footer>
+
+  <a class="volver" href="../../index.html#plantillas"><span aria-hidden="true">←</span> Ver todas las plantillas</a>
+
+  <script>
+    // Fecha del día en la cabecera, como en un diario
+    document.querySelectorAll("[data-fecha]").forEach(function (el) {
+      var t = new Date().toLocaleDateString("es-UY", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
+      el.textContent = t.charAt(0).toUpperCase() + t.slice(1);
+    });
+  </script>
+</body>
+</html>
