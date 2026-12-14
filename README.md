@@ -46,3 +46,11 @@ Cada propuesta queda en `https://<usuario>.github.io/propuestas-la-paloma/<carpe
 - Confirmar si el 099 431 358 tiene WhatsApp; por ahora solo figura para llamar.
 - Wanderlog dice que tacos, quesadillas, nachos y enchiladas están marcados sin gluten en la carta: no lo puse en la página hasta confirmarlo.
 - Fotos propias del local.
+
+## Pendientes · Arrecife
+
+- Precios del menú (están como `$ —`). Las categorías salen del sitio oficial de Turismo Rocha; los platos, de reseñas. Falta la carta completa y los "platos de autor".
+- Horarios: el sitio oficial solo dice "abierto todo el año". Los turnos (12–16 y 20–00) coinciden en Wanderlog y Sluurpy, pero los días no: una fuente dice abierto todos los días y otra dice domingo cerrado y sábado solo al mediodía.
+- Confirmar si el espacio de juegos para chicos sigue estando (sale de una reseña y de Wanderlog).
+- No se encontró WhatsApp; el 4479 6837 es un fijo.
+- Fotos propias del local.
