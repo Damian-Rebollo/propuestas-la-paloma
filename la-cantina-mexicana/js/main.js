@@ -1,4 +1,4 @@
-// La Cantina Mexicana · navegación móvil, día de hoy en horarios y año del footer
+// La Cantina Mexicana · navegación móvil y año del footer
 (function () {
   const toggle = document.querySelector(".nav-toggle");
   const nav = document.getElementById("nav-principal");
@@ -26,20 +26,6 @@
       }
     });
   }
-
-  // Marcar el día de hoy en la tabla de horarios
-  const hoy = String(new Date().getDay()); // 0 = domingo
-  document.querySelectorAll(".horarios tr[data-dias]").forEach(function (fila) {
-    if (fila.dataset.dias.split(" ").indexOf(hoy) !== -1) {
-      fila.classList.add("es-hoy");
-      const th = fila.querySelector("th");
-      const badge = document.createElement("span");
-      badge.className = "badge-hoy";
-      badge.textContent = "Hoy";
-      th.appendChild(document.createTextNode(" "));
-      th.appendChild(badge);
-    }
-  });
 
   document.querySelectorAll("[data-year]").forEach(function (el) {
     el.textContent = new Date().getFullYear();
