@@ -36,3 +36,13 @@ Cada propuesta queda en `https://<usuario>.github.io/propuestas-la-paloma/<carpe
 - Horarios reales.
 - Confirmar con el local los ítems del menú. Muzzarella, pepperoni, cheddar y panceta, smash burgers, fainá y cerveza de guayabo salen de reseñas; el resto es de ejemplo.
 - Fotos propias del local (hoy la página usa ilustraciones en SVG).
+- "Rock": una reseña dice "un lugar con mucho rock". Confirmar si se refiere a la música.
+
+## Pendientes · La Cantina Mexicana
+
+- Precios del menú (están como `$ —`). Todos los platos salen de reseñas; falta confirmar la carta completa.
+- Horarios: se usaron los de Wanderlog (jue–vie 19–23:30; sáb–dom 12–15:30 y 19–23:30; lun–mié cerrado). Otras guías difieren.
+- Formas de pago: casi todas las reseñas dicen efectivo o transferencia, sin tarjetas. Una guía dice que aceptan tarjeta.
+- Confirmar si el 099 431 358 tiene WhatsApp; por ahora solo figura para llamar.
+- Wanderlog dice que tacos, quesadillas, nachos y enchiladas están marcados sin gluten en la carta: no lo puse en la página hasta confirmarlo.
+- Fotos propias del local.

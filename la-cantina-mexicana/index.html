@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="es-UY" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <script>document.documentElement.classList.remove("no-js");</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>La Cantina Mexicana · La Paloma, Rocha</title>
+  <meta name="description" content="La Cantina Mexicana en La Paloma, Rocha: tacos, quesadillas, enchiladas, tablas para compartir y margaritas. Menú, horarios, ubicación y contacto.">
+  <meta name="theme-color" content="#c81d64">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- Símbolos SVG reutilizables -->
+  <svg width="0" height="0" class="visually-hidden" aria-hidden="true" focusable="false">
+    <!-- Banderín de papel picado: el contorno y los calados van en un solo path con evenodd -->
+    <symbol id="banderin" viewBox="0 0 60 72">
+      <path fill-rule="evenodd" d="M0 0H60V60L52.5 72L45 60L37.5 72L30 60L22.5 72L15 60L7.5 72L0 60Z
+        M30 16l9 11-9 11-9-11z
+        M10 12a4 4 0 1 0 8 0a4 4 0 1 0-8 0z
+        M42 12a4 4 0 1 0 8 0a4 4 0 1 0-8 0z
+        M10 42a4 4 0 1 0 8 0a4 4 0 1 0-8 0z
+        M42 42a4 4 0 1 0 8 0a4 4 0 1 0-8 0z
+        M27 47h6v6h-6z"/>
+    </symbol>
+  </svg>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#inicio" aria-label="La Cantina Mexicana, ir al inicio">
+        <span class="logo-badge" aria-hidden="true">LC</span>
+        <span class="logo-text">
+          <span class="logo-name">La Cantina Mexicana</span>
+          <span class="logo-sub">La Paloma · Rocha</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-principal">
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="visually-hidden">Abrir menú de navegación</span>
+      </button>
+
+      <nav id="nav-principal" class="nav" aria-label="Principal">
+        <ul>
+          <li><a href="#menu">Menú</a></li>
+          <li><a href="#el-lugar">El lugar</a></li>
+          <li><a href="#horarios">Horarios</a></li>
+          <li><a href="#ubicacion">Cómo llegar</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- ============ HERO ============ -->
+    <section id="inicio" class="hero" aria-labelledby="hero-titulo">
+      <svg class="papel-picado" viewBox="0 0 1440 96" preserveAspectRatio="xMidYMin slice" aria-hidden="true" focusable="false">
+        <path class="cuerda" d="M0 10 Q720 26 1440 10" fill="none"/>
+        <use href="#banderin" x="6"    y="12" width="60" height="72" class="c1"/>
+        <use href="#banderin" x="78"   y="14" width="60" height="72" class="c2"/>
+        <use href="#banderin" x="150"  y="15" width="60" height="72" class="c3"/>
+        <use href="#banderin" x="222"  y="16" width="60" height="72" class="c4"/>
+        <use href="#banderin" x="294"  y="17" width="60" height="72" class="c5"/>
+        <use href="#banderin" x="366"  y="18" width="60" height="72" class="c1"/>
+        <use href="#banderin" x="438"  y="19" width="60" height="72" class="c2"/>
+        <use href="#banderin" x="510"  y="19" width="60" height="72" class="c3"/>
+        <use href="#banderin" x="582"  y="20" width="60" height="72" class="c4"/>
+        <use href="#banderin" x="654"  y="20" width="60" height="72" class="c5"/>
+        <use href="#banderin" x="726"  y="20" width="60" height="72" class="c1"/>
+        <use href="#banderin" x="798"  y="20" width="60" height="72" class="c2"/>
+        <use href="#banderin" x="870"  y="19" width="60" height="72" class="c3"/>
+        <use href="#banderin" x="942"  y="19" width="60" height="72" class="c4"/>
+        <use href="#banderin" x="1014" y="18" width="60" height="72" class="c5"/>
+        <use href="#banderin" x="1086" y="17" width="60" height="72" class="c1"/>
+        <use href="#banderin" x="1158" y="16" width="60" height="72" class="c2"/>
+        <use href="#banderin" x="1230" y="15" width="60" height="72" class="c3"/>
+        <use href="#banderin" x="1302" y="14" width="60" height="72" class="c4"/>
+        <use href="#banderin" x="1374" y="12" width="60" height="72" class="c5"/>
+      </svg>
+
+      <div class="container hero-content">
+        <p class="eyebrow">Comida mexicana en La Paloma</p>
+        <h1 id="hero-titulo">Tacos, quesadillas<br>y <span class="resalte">tablas para compartir</span></h1>
+        <p class="hero-lead">
+          Enchiladas, huevos rancheros, margaritas y tres leches, en un lugar lleno de color
+          atendido por sus dueños. Porciones abundantes: vení con hambre.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#menu">Ver el menú</a>
+          <a class="btn btn-secondary" href="tel:+59899431358">Reservar: 099 431 358</a>
+        </div>
+        <p class="hero-rating">
+          <span class="estrellas" aria-hidden="true">★★★★★</span>
+          <span><strong>4,5</strong> en Google · más de 1.700 reseñas</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- Datos clave -->
+    <section class="datos" aria-label="Datos importantes">
+      <ul class="container datos-lista">
+        <li>
+          <span class="dato-icono" aria-hidden="true">📅</span>
+          <span><strong>Jueves a domingo</strong>De noche, y mediodía el fin de semana</span>
+        </li>
+        <li>
+          <span class="dato-icono" aria-hidden="true">💵</span>
+          <span><strong>Efectivo o transferencia</strong>No se aceptan tarjetas</span>
+        </li>
+        <li>
+          <span class="dato-icono" aria-hidden="true">📞</span>
+          <span><strong>Conviene reservar</strong>Son pocas mesas y se llena</span>
+        </li>
+        <li>
+          <span class="dato-icono" aria-hidden="true">☀️</span>
+          <span><strong>Adentro y afuera</strong>Mesas en la terraza</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ============ MENÚ ============ -->
+    <section id="menu" class="section section-menu" aria-labelledby="menu-titulo">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">La carta</p>
+          <h2 id="menu-titulo">Menú</h2>
+          <p class="section-lead">Si te gusta el picante, pedí las salsas fuertes. Preguntá por el plato del día.</p>
+        </header>
+
+        <nav class="menu-chips" aria-label="Categorías del menú">
+          <a href="#cat-compartir">Para compartir</a>
+          <a href="#cat-tacos">Tacos</a>
+          <a href="#cat-platos">Platos</a>
+          <a href="#cat-postres">Postres</a>
+          <a href="#cat-bebidas">Bebidas</a>
+        </nav>
+
+        <!--
+          EDITAR MENÚ: cambiá nombres, descripciones y precios acá.
+          Todos los platos salen de reseñas de clientes; los precios están como "$ —" hasta confirmarlos.
+        -->
+        <div class="menu-grid">
+          <section id="cat-compartir" class="categoria cat-rosa" aria-labelledby="cat-compartir-t">
+            <h3 id="cat-compartir-t">Para compartir</h3>
+            <ul class="platos">
+              <li class="plato plato-destacado">
+                <div class="plato-linea"><span class="plato-nombre">Tabla mexicana</span><span class="plato-precio">$ —</span></div>
+                <p class="plato-desc">Para dos o más. Viene con salsas para probar y alioli de morrón. La más pedida.</p>
+              </li>
+              <li class="plato">
+                <div class="plato-linea"><span class="plato-nombre">Tabla de mar</span><span class="plato-precio">$ —</span></div>
+                <p class="plato-desc">La versión con mariscos, para compartir.</p>
+              </li>
+              <li class="plato">
+                <div class="plato-linea"><span class="plato-nombre">Nachos</span><span class="plato-precio">$ —</span></div>
+                <p class="plato-desc">Con variedad de salsas.</p>
+              </li>
+            </ul>
+          </section>
+
+          <section id="cat-tacos" class="categoria cat-turquesa" aria-labelledby="cat-tacos-t">
+            <h3 id="cat-tacos-t">Tacos</h3>
+            <ul class="platos">
+              <li class="plato">
+                <div class="plato-linea"><span class="plato-nombre">Tacos de carne</span><span class="plato-precio">$ —</span></div>
+              </li>
+              <li class="plato">
+                <div class="plato-linea"><span class="plato-nombre">Tacos de pollo</span><span class="plato-precio">$ —</span></div>
+              </li>
+              <li class="plato plato-destacado">
+                <div class="plato-linea"><span class="plato-nombre">Tacos de camarón</span><span class="plato-precio">$ —</span></div>
+                <p class="plato-desc">Camarones empanizados en coco.</p>
+              </li>
+            </ul>
+          </section>
+
+          <section id="cat-platos" class="categoria cat-naranja" aria-labelledby="cat-platos-t">
+            <h3 id="cat-platos-t">Platos</h3>
+            <ul class="platos">
+              <li class="plato plato-destacado">
+                <div class="plato-linea"><span class="plato-nombre">Quesadillas</span><span class="plato-precio">$ —</span></div>
+              </li>
+              <li class="plato">
+                <div class="plato-linea"><span class="plato-nombre">Burrito</span><span class="plato-precio">$ —</span></div>
+              </li>
+              <li class="plato">
+                <div class="plato-linea"><span class="plato-nombre">Enchiladas verdes</span><span class="plato-precio">$ —</span></div>
+                <p class="plato-desc">Picantes.</p>
+              </li>
+              <li class="plato">
+                <div class="plato-linea"><span class="plato-nombre">Enchiladas rojas</span><span class="plato-precio">$ —</span></div>
+              </li>
+              <li class="plato">
+                <div class="plato-linea"><span class="plato-nombre">Huevos rancheros</span><span class="plato-precio">$ —</span></div>
+              </li>
+              <li class="plato">
+                <div class="plato-linea"><span class="plato-nombre">Pastel azteca</span><span class="plato-precio">$ —</span></div>
+              </li>
+              <li class="plato">
+                <div class="plato-linea"><span class="plato-nombre">Plato del día</span><span class="plato-precio">$ —</span></div>
+                <p class="plato-desc">Cambia seguido. Preguntá qué hay hoy.</p>
+              </li>
+            </ul>
+          </section>
+
+          <section id="cat-postres" class="categoria cat-amarillo" aria-labelledby="cat-postres-t">
+            <h3 id="cat-postres-t">Postres</h3>
+            <ul class="platos">
+              <li class="plato plato-destacado">
+                <div class="plato-linea"><span class="plato-nombre">Tres leches</span><span class="plato-precio">$ —</span></div>
+              </li>
+              <li class="plato">
+                <div class="plato-linea"><span class="plato-nombre">Mousse de lima</span><span class="plato-precio">$ —</span></div>
+              </li>
+              <li class="plato">
+                <div class="plato-linea"><span class="plato-nombre">Pie de moras</span><span class="plato-precio">$ —</span></div>
+              </li>
+            </ul>
+          </section>
+
+          <section id="cat-bebidas" class="categoria cat-verde" aria-labelledby="cat-bebidas-t">
+            <h3 id="cat-bebidas-t">Bebidas</h3>
+            <ul class="platos">
+              <li class="plato plato-destacado">
+                <div class="plato-linea"><span class="plato-nombre">Margarita</span><span class="plato-precio">$ —</span></div>
+              </li>
+              <li class="plato">
+                <div class="plato-linea"><span class="plato-nombre">Daiquiri</span><span class="plato-precio">$ —</span></div>
+              </li>
+              <li class="plato">
+                <div class="plato-linea"><span class="plato-nombre">Limonada de la casa</span><span class="plato-precio">$ —</span></div>
+              </li>
+              <li class="plato">
+                <div class="plato-linea"><span class="plato-nombre">Licuados</span><span class="plato-precio">$ —</span></div>
+                <p class="plato-desc">Maracuyá, mango o ananá.</p>
+              </li>
+              <li class="plato">
+                <div class="plato-linea"><span class="plato-nombre">Café</span><span class="plato-precio">$ —</span></div>
+              </li>
+            </ul>
+          </section>
+        </div>
+
+        <p class="menu-nota">Las porciones son grandes: preguntá por medias porciones. También preparamos para llevar.</p>
+      </div>
+    </section>
+
+    <!-- ============ EL LUGAR ============ -->
+    <section id="el-lugar" class="section section-lugar" aria-labelledby="lugar-titulo">
+      <div class="container lugar-grid">
+        <div class="lugar-texto">
+          <p class="eyebrow">El lugar</p>
+          <h2 id="lugar-titulo">Color, sabor y atención de los dueños</h2>
+          <p>
+            La Cantina es un lugar chico y con mucha personalidad: arte y colores mexicanos,
+            mesas adentro y una terraza afuera bajo las sombrillas.
+          </p>
+          <p>
+            La atienden sus dueños. Lo que más se repite en las reseñas: la buena atención
+            y los platos abundantes.
+          </p>
+          <ul class="rasgos">
+            <li><span aria-hidden="true">🌮</span> Porciones abundantes</li>
+            <li><span aria-hidden="true">🌶️</span> Salsas fuertes a pedido</li>
+            <li><span aria-hidden="true">🍹</span> Margaritas y licuados</li>
+            <li><span aria-hidden="true">🐶</span> Mascotas bienvenidas</li>
+          </ul>
+        </div>
+
+        <div class="resenas" aria-label="Lo que dicen en Google">
+          <figure class="resena">
+            <blockquote><p>“Uno de los mejores lugares para comer en La Paloma, sabor realmente mexicano.”</p></blockquote>
+            <figcaption>Reseña en Google</figcaption>
+          </figure>
+          <figure class="resena">
+            <blockquote><p>“La tabla mexicana es muy recomendable; trae un alioli de morrón espectacular.”</p></blockquote>
+            <figcaption>Reseña en Google</figcaption>
+          </figure>
+          <figure class="resena">
+            <blockquote><p>“Nos encanta este lugar, atendido por sus dueños, ¡la comida deliciosa!”</p></blockquote>
+            <figcaption>Reseña en Google</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HORARIOS ============ -->
+    <section id="horarios" class="section section-horarios" aria-labelledby="horarios-titulo">
+      <div class="container horarios-wrap">
+        <header class="section-head">
+          <p class="eyebrow">Cuándo venir</p>
+          <h2 id="horarios-titulo">Horarios</h2>
+          <p class="section-lead">Pueden cambiar según la temporada. Ante la duda, llamá antes de venir.</p>
+        </header>
+
+        <!-- EDITAR: confirmar horarios con el local -->
+        <table class="horarios">
+          <caption class="visually-hidden">Horarios de atención por día</caption>
+          <tbody>
+            <tr data-dias="1 2 3"><th scope="row">Lunes a miércoles</th><td class="cerrado">Cerrado</td></tr>
+            <tr data-dias="4"><th scope="row">Jueves</th><td>19:00 – 23:30</td></tr>
+            <tr data-dias="5"><th scope="row">Viernes</th><td>19:00 – 23:30</td></tr>
+            <tr data-dias="6"><th scope="row">Sábado</th><td>12:00 – 15:30 <span class="sep">·</span> 19:00 – 23:30</td></tr>
+            <tr data-dias="0"><th scope="row">Domingo</th><td>12:00 – 15:30 <span class="sep">·</span> 19:00 – 23:30</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ============ UBICACIÓN ============ -->
+    <section id="ubicacion" class="section section-ubicacion" aria-labelledby="ubicacion-titulo">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Cómo llegar</p>
+          <h2 id="ubicacion-titulo">Dónde estamos</h2>
+          <p class="section-lead">Calle Botavara, La Paloma, Rocha.</p>
+        </header>
+
+        <div class="mapa-wrap">
+          <iframe
+            class="mapa"
+            title="Mapa con la ubicación de La Cantina Mexicana en La Paloma"
+            src="https://maps.google.com/maps?q=-34.6601859,-54.170179&amp;z=16&amp;output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+
+        <div class="mapa-acciones">
+          <a class="btn btn-primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=-34.6601859,-54.170179" target="_blank" rel="noopener">
+            Abrir indicaciones en Google Maps
+          </a>
+          <a class="btn btn-outline" href="https://www.google.com/maps/place/Restaurante+La+Cantina+Mexicana/@-34.6601859,-54.170179,17z" target="_blank" rel="noopener">
+            Ver fotos y reseñas
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACTO ============ -->
+    <section id="contacto" class="section section-contacto" aria-labelledby="contacto-titulo">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Contacto</p>
+          <h2 id="contacto-titulo">Reservá tu mesa</h2>
+        </header>
+
+        <div class="contacto-grid">
+          <article class="contacto-card">
+            <h3>Teléfono</h3>
+            <p>Llamá para reservar o pedir para llevar.</p>
+            <a class="contacto-link" href="tel:+59899431358">099 431 358</a>
+          </article>
+
+          <article class="contacto-card">
+            <h3>Dirección</h3>
+            <address>
+              Calle Botavara<br>
+              La Paloma, Rocha<br>
+              Uruguay
+            </address>
+          </article>
+
+          <article class="contacto-card">
+            <h3>Formas de pago</h3>
+            <!-- EDITAR: confirmar con el local -->
+            <p>Efectivo o transferencia bancaria. No se aceptan tarjetas.</p>
+          </article>
+
+          <article class="contacto-card">
+            <h3>Facebook</h3>
+            <p>Seguinos en Facebook.</p>
+            <a class="contacto-link" href="https://www.facebook.com/La-Cantina-Mexicana-558105684358307/" target="_blank" rel="noopener">La Cantina Mexicana</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-logo">La Cantina Mexicana</p>
+      <p>Calle Botavara, La Paloma, Rocha · 099 431 358</p>
+      <p class="footer-copy">© <span data-year>2026</span> La Cantina Mexicana</p>
+    </div>
+  </footer>
+
+  <a class="llamar-float" href="tel:+59899431358" aria-label="Llamar para reservar">
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/>
+    </svg>
+  </a>
+</body>
+</html>
