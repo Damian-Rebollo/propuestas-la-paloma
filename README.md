@@ -16,6 +16,20 @@ la-cantina-mexicana/
 arrecife/
 ```
 
+## Plantillas de ejemplo
+
+En `plantillas/` hay 5 diseños genéricos, sin datos de ningún comercio, con animaciones:
+
+| Plantilla | Estilo | Movimiento |
+|---|---|---|
+| `nocturna/` | Bosque de noche, pergamino | Paralaje de pinos, estrellas, chispas, menú tipo libro con pestañas |
+| `fiesta/` | Colorido, papel picado | Banderines que se mecen, sello giratorio, formas que cambian, tarjetas que se inclinan |
+| `marea/` | Costero, azul y coral | Olas en capas, atardecer, burbujas, carrusel, pestañas verticales |
+| `cafe/` | Cafetería / panadería | Vapor de la taza, texto en círculo, íconos que se dibujan, pizarra, ticket |
+| `brasa/` | Parrilla / hamburguesería | Resplandor de fuego, humo, brasas, letras gigantes, filas que se encienden |
+
+Todas comparten `plantillas/assets/base.css` y `plantillas/assets/motion.js`. Respetan la opción "reducir movimiento" del sistema y funcionan con teclado.
+
 ## Ver en local
 
 Abrí `index.html` en el navegador, o levantá un servidor simple:

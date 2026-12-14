@@ -272,8 +272,6 @@ a { color: var(--rosa); }
 
 @media (prefers-reduced-motion: no-preference) {
   .papel-picado use {
-    transform-box: fill-box;
-    transform-origin: 50% 0;
     animation: mecer 5s ease-in-out infinite;
   }
   .papel-picado use:nth-of-type(2n) { animation-delay: -1.5s; }

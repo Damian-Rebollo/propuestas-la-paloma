@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es-UY" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <script>document.documentElement.className = "js" + (matchMedia("(prefers-reduced-motion: reduce)").matches ? "" : " anim");</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Plantilla Brasa · Ejemplo</title>
+  <meta name="description" content="Plantilla de ejemplo para una parrilla u hamburguesería.">
+  <meta name="theme-color" content="#121110">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/base.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="../assets/motion.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <div class="grano" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#inicio">
+        <span class="logo-llama" aria-hidden="true">
+          <svg viewBox="0 0 24 32"><path d="M12 1c2 6 9 9 9 18a9 9 0 0 1-18 0c0-4 2-7 4-9 0 3 1 5 3 6-1-6 1-11 2-15z" fill="currentColor"/></svg>
+        </span>
+        <span class="logo-name">Nombre del local</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-principal">
+        <span aria-hidden="true"></span>
+        <span class="visually-hidden">Abrir menú de navegación</span>
+      </button>
+      <nav id="nav-principal" class="nav" aria-label="Principal">
+        <ul>
+          <li><a href="#combos">Combos</a></li>
+          <li><a href="#menu">Menú</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- ============ PORTADA ============ -->
+    <section id="inicio" class="hero" aria-labelledby="hero-titulo">
+      <div class="fuego" aria-hidden="true">
+        <span class="resplandor r1"></span>
+        <span class="resplandor r2"></span>
+        <span class="humo h1"></span>
+        <span class="humo h2"></span>
+      </div>
+      <div class="brasas" aria-hidden="true">
+        <span style="--x:8%;--t:0s;--v:6s"></span>
+        <span style="--x:17%;--t:1.5s;--v:8s"></span>
+        <span style="--x:26%;--t:3s;--v:7s"></span>
+        <span style="--x:39%;--t:.8s;--v:9s"></span>
+        <span style="--x:50%;--t:2.2s;--v:6.5s"></span>
+        <span style="--x:61%;--t:4s;--v:8.5s"></span>
+        <span style="--x:73%;--t:1.2s;--v:7.5s"></span>
+        <span style="--x:84%;--t:3.4s;--v:9s"></span>
+        <span style="--x:93%;--t:.4s;--v:7s"></span>
+      </div>
+
+      <div class="container hero-content">
+        <p class="eyebrow reveal">Tipo de local · Ciudad</p>
+        <h1 id="hero-titulo" class="split">Nombre del local</h1>
+        <div class="hero-pie">
+          <p class="hero-lead reveal" style="--d:3">Una frase corta, directa y con hambre que presente la propuesta.</p>
+          <div class="hero-actions reveal" style="--d:4">
+            <a class="btn btn-fuego" href="#menu">Ver el menú</a>
+            <a class="btn btn-borde" href="#contacto">Pedir</a>
+          </div>
+        </div>
+      </div>
+      <span class="scroll-hint" aria-hidden="true"></span>
+    </section>
+
+    <!-- Cinta con letras caladas -->
+    <div class="cinta marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Categoría</span><span class="sep">✦</span><span class="lleno">Categoría</span><span class="sep">✦</span><span>Categoría</span><span class="sep">✦</span><span class="lleno">Categoría</span><span class="sep">✦</span>
+        <span>Categoría</span><span class="sep">✦</span><span class="lleno">Categoría</span><span class="sep">✦</span><span>Categoría</span><span class="sep">✦</span><span class="lleno">Categoría</span><span class="sep">✦</span>
+      </div>
+    </div>
+
+    <!-- ============ COMBOS ============ -->
+    <section id="combos" class="section section-combos" aria-labelledby="combos-titulo">
+      <div class="container">
+        <header class="head-fila">
+          <h2 id="combos-titulo" class="split">Combos</h2>
+          <p class="reveal" style="--d:2">Texto breve sobre las promociones o combos.</p>
+        </header>
+        <div class="combos">
+          <article class="combo reveal" style="--d:0" data-tilt>
+            <span class="combo-num">01</span>
+            <div class="ph combo-foto">Foto</div>
+            <h3>Nombre del combo</h3>
+            <p>Descripción breve de lo que incluye.</p>
+            <p class="combo-precio">$ 000</p>
+          </article>
+          <article class="combo combo-destacado reveal" style="--d:1" data-tilt>
+            <span class="combo-num">02</span>
+            <span class="combo-etiqueta">Destacado</span>
+            <div class="ph combo-foto">Foto</div>
+            <h3>Nombre del combo</h3>
+            <p>Descripción breve de lo que incluye.</p>
+            <p class="combo-precio">$ 000</p>
+          </article>
+          <article class="combo reveal" style="--d:2" data-tilt>
+            <span class="combo-num">03</span>
+            <div class="ph combo-foto">Foto</div>
+            <h3>Nombre del combo</h3>
+            <p>Descripción breve de lo que incluye.</p>
+            <p class="combo-precio">$ 000</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MENÚ ============ -->
+    <section id="menu" class="section section-menu" aria-labelledby="menu-titulo">
+      <div class="container" data-tabs>
+        <header class="head-fila">
+          <h2 id="menu-titulo" class="split">Menú</h2>
+          <div class="tabs-list linea reveal" style="--d:2" role="tablist" aria-label="Categorías del menú">
+            <span class="tab-indicator" aria-hidden="true"></span>
+            <button class="tab" role="tab" id="tab-1" aria-controls="panel-1" aria-selected="true">Categoría 1</button>
+            <button class="tab" role="tab" id="tab-2" aria-controls="panel-2" aria-selected="false" tabindex="-1">Categoría 2</button>
+            <button class="tab" role="tab" id="tab-3" aria-controls="panel-3" aria-selected="false" tabindex="-1">Categoría 3</button>
+            <button class="tab" role="tab" id="tab-4" aria-controls="panel-4" aria-selected="false" tabindex="-1">Categoría 4</button>
+          </div>
+        </header>
+
+        <div class="tab-panel" id="panel-1" role="tabpanel" aria-labelledby="tab-1" tabindex="0">
+          <ol class="platos">
+            <li class="plato"><span class="plato-n">01</span><div><h3 class="plato-nombre">Nombre del plato</h3><p class="plato-desc">Descripción breve del plato.</p></div><span class="plato-precio">$ 000</span></li>
+            <li class="plato"><span class="plato-n">02</span><div><h3 class="plato-nombre">Nombre del plato</h3><p class="plato-desc">Descripción breve del plato.</p></div><span class="plato-precio">$ 000</span></li>
+            <li class="plato"><span class="plato-n">03</span><div><h3 class="plato-nombre">Nombre del plato</h3><p class="plato-desc">Descripción breve del plato.</p></div><span class="plato-precio">$ 000</span></li>
+            <li class="plato"><span class="plato-n">04</span><div><h3 class="plato-nombre">Nombre del plato</h3><p class="plato-desc">Descripción breve del plato.</p></div><span class="plato-precio">$ 000</span></li>
+          </ol>
+        </div>
+        <div class="tab-panel" id="panel-2" role="tabpanel" aria-labelledby="tab-2" tabindex="0">
+          <ol class="platos">
+            <li class="plato"><span class="plato-n">01</span><div><h3 class="plato-nombre">Nombre del plato</h3><p class="plato-desc">Descripción breve del plato.</p></div><span class="plato-precio">$ 000</span></li>
+            <li class="plato"><span class="plato-n">02</span><div><h3 class="plato-nombre">Nombre del plato</h3><p class="plato-desc">Descripción breve del plato.</p></div><span class="plato-precio">$ 000</span></li>
+            <li class="plato"><span class="plato-n">03</span><div><h3 class="plato-nombre">Nombre del plato</h3><p class="plato-desc">Descripción breve del plato.</p></div><span class="plato-precio">$ 000</span></li>
+          </ol>
+        </div>
+        <div class="tab-panel" id="panel-3" role="tabpanel" aria-labelledby="tab-3" tabindex="0">
+          <ol class="platos">
+            <li class="plato"><span class="plato-n">01</span><div><h3 class="plato-nombre">Nombre del plato</h3><p class="plato-desc">Descripción breve del plato.</p></div><span class="plato-precio">$ 000</span></li>
+            <li class="plato"><span class="plato-n">02</span><div><h3 class="plato-nombre">Nombre del plato</h3><p class="plato-desc">Descripción breve del plato.</p></div><span class="plato-precio">$ 000</span></li>
+            <li class="plato"><span class="plato-n">03</span><div><h3 class="plato-nombre">Nombre del plato</h3><p class="plato-desc">Descripción breve del plato.</p></div><span class="plato-precio">$ 000</span></li>
+            <li class="plato"><span class="plato-n">04</span><div><h3 class="plato-nombre">Nombre del plato</h3><p class="plato-desc">Descripción breve del plato.</p></div><span class="plato-precio">$ 000</span></li>
+          </ol>
+        </div>
+        <div class="tab-panel" id="panel-4" role="tabpanel" aria-labelledby="tab-4" tabindex="0">
+          <ol class="platos">
+            <li class="plato"><span class="plato-n">01</span><div><h3 class="plato-nombre">Nombre de la bebida</h3><p class="plato-desc">Descripción breve.</p></div><span class="plato-precio">$ 000</span></li>
+            <li class="plato"><span class="plato-n">02</span><div><h3 class="plato-nombre">Nombre de la bebida</h3><p class="plato-desc">Descripción breve.</p></div><span class="plato-precio">$ 000</span></li>
+            <li class="plato"><span class="plato-n">03</span><div><h3 class="plato-nombre">Nombre de la bebida</h3><p class="plato-desc">Descripción breve.</p></div><span class="plato-precio">$ 000</span></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FRASE GRANDE ============ -->
+    <section class="frase" aria-label="Frase destacada">
+      <div class="container">
+        <p class="frase-texto split">Una frase grande que resuma la experiencia del lugar.</p>
+      </div>
+    </section>
+
+    <!-- ============ CONTACTO ============ -->
+    <section id="contacto" class="section section-contacto" aria-labelledby="contacto-titulo">
+      <div class="container contacto-grid">
+        <div>
+          <h2 id="contacto-titulo" class="split">Contacto</h2>
+          <dl class="datos">
+            <div class="reveal" style="--d:1"><dt>Dirección</dt><dd>Calle y número, Ciudad</dd></div>
+            <div class="reveal" style="--d:2"><dt>Teléfono</dt><dd>000 000 000</dd></div>
+            <div class="reveal" style="--d:3"><dt>Horarios</dt><dd>Días · 00:00 – 00:00</dd></div>
+            <div class="reveal" style="--d:4"><dt>Redes</dt><dd>@usuario</dd></div>
+          </dl>
+        </div>
+        <div class="mapa-ph reveal zoom" style="--d:2" role="img" aria-label="Mapa de ejemplo">
+          <svg viewBox="0 0 400 320" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <rect width="400" height="320" fill="#1c1a18"/>
+            <path d="M-10 80 L410 120 M-10 220 L410 190 M110 -10 L140 330 M290 -10 L260 330" stroke="#2c2926" stroke-width="16" fill="none"/>
+            <path d="M-10 80 L410 120 M-10 220 L410 190 M110 -10 L140 330 M290 -10 L260 330" stroke="#3b3733" stroke-width="2" stroke-dasharray="8 10" fill="none"/>
+          </svg>
+          <span class="pin-onda"></span>
+          <svg class="pin" viewBox="0 0 24 24" aria-hidden="true"><path fill="#ff5a1f" d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-logo">Nombre del local</p>
+      <p class="footer-copy">© <span data-year>2026</span> · Plantilla de ejemplo</p>
+    </div>
+  </footer>
+
+  <a class="volver" href="../../index.html#plantillas"><span aria-hidden="true">←</span> Ver todas las plantillas</a>
+</body>
+</html>

@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es-UY" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <script>document.documentElement.className = "js" + (matchMedia("(prefers-reduced-motion: reduce)").matches ? "" : " anim");</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Plantilla Café · Ejemplo</title>
+  <meta name="description" content="Plantilla de ejemplo para una cafetería o panadería.">
+  <meta name="theme-color" content="#3b2418">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=Manrope:wght@400;500;700&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/base.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="../assets/motion.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#inicio">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32"><path d="M6 12h16v7a7 7 0 0 1-7 7h-2a7 7 0 0 1-7-7z" fill="currentColor"/><path d="M22 14h2a3 3 0 0 1 0 6h-2" fill="none" stroke="currentColor" stroke-width="2.2"/></svg>
+        </span>
+        <span class="logo-text">
+          <span class="logo-name">Nombre del local</span>
+          <span class="logo-sub">Tipo de local · Ciudad</span>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-principal">
+        <span aria-hidden="true"></span>
+        <span class="visually-hidden">Abrir menú de navegación</span>
+      </button>
+      <nav id="nav-principal" class="nav" aria-label="Principal">
+        <ul>
+          <li><a href="#propuesta">Propuesta</a></li>
+          <li><a href="#menu">Menú</a></li>
+          <li><a href="#horarios">Horarios</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- ============ PORTADA ============ -->
+    <section id="inicio" class="hero" aria-labelledby="hero-titulo">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow reveal">Tipo de local · Ciudad</p>
+          <h1 id="hero-titulo" class="split">Nombre del local</h1>
+          <p class="hero-lead reveal" style="--d:3">Una frase corta y cálida que invite a pasar, sentarse y quedarse un rato.</p>
+          <div class="hero-actions reveal" style="--d:4">
+            <a class="btn btn-primary" href="#menu">Ver el menú</a>
+            <a class="btn btn-link" href="#contacto">Cómo llegar</a>
+          </div>
+        </div>
+
+        <div class="taza-wrap reveal zoom" style="--d:2" aria-hidden="true">
+          <svg class="aro" viewBox="0 0 300 300">
+            <defs><path id="aro-path" d="M150 150 m-120 0 a120 120 0 1 1 240 0 a120 120 0 1 1 -240 0"/></defs>
+            <text><textPath href="#aro-path">Recién hecho · Todos los días · Recién hecho · Todos los días ·</textPath></text>
+          </svg>
+          <div class="taza-circulo">
+            <svg class="taza" viewBox="0 0 200 200">
+              <g class="vapor" fill="none" stroke-linecap="round" stroke-width="5">
+                <path class="v1" d="M78 70 C 68 55 88 45 78 30"/>
+                <path class="v2" d="M100 66 C 90 50 110 40 100 22"/>
+                <path class="v3" d="M122 70 C 112 55 132 45 122 30"/>
+              </g>
+              <ellipse cx="100" cy="168" rx="70" ry="10" class="plato-sombra"/>
+              <path d="M44 88h112v34a46 46 0 0 1-46 46h-20a46 46 0 0 1-46-46z" class="taza-cuerpo"/>
+              <path d="M156 98h10a20 20 0 0 1 0 40h-12" class="taza-asa"/>
+              <ellipse cx="100" cy="88" rx="56" ry="9" class="taza-borde"/>
+              <ellipse cx="100" cy="89" rx="48" ry="6" class="taza-cafe"/>
+            </svg>
+          </div>
+          <span class="grano g1"></span>
+          <span class="grano g2"></span>
+          <span class="grano g3"></span>
+          <span class="grano g4"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cinta en movimiento -->
+    <div class="cinta marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Categoría</span><span class="sep">●</span><span>Categoría</span><span class="sep">●</span><span>Categoría</span><span class="sep">●</span><span>Categoría</span><span class="sep">●</span><span>Categoría</span><span class="sep">●</span><span>Categoría</span><span class="sep">●</span>
+        <span>Categoría</span><span class="sep">●</span><span>Categoría</span><span class="sep">●</span><span>Categoría</span><span class="sep">●</span><span>Categoría</span><span class="sep">●</span><span>Categoría</span><span class="sep">●</span><span>Categoría</span><span class="sep">●</span>
+      </div>
+    </div>
+
+    <!-- ============ PROPUESTA ============ -->
+    <section id="propuesta" class="section section-propuesta" aria-labelledby="propuesta-titulo">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow reveal">Nuestra propuesta</p>
+          <h2 id="propuesta-titulo" class="split">Título de la sección</h2>
+          <p class="section-lead reveal" style="--d:2">Texto breve que presente la propuesta del lugar.</p>
+        </header>
+        <div class="pilares">
+          <article class="pilar reveal" style="--d:0">
+            <svg class="icono" viewBox="0 0 48 48" aria-hidden="true"><path pathLength="1" d="M10 20h24v10a10 10 0 0 1-10 10h-4a10 10 0 0 1-10-10zM34 23h3a4 4 0 0 1 0 8h-3M16 8c-2 3 2 5 0 8M22 8c-2 3 2 5 0 8M28 8c-2 3 2 5 0 8"/></svg>
+            <h3>Característica</h3>
+            <p>Descripción breve de esta característica del lugar.</p>
+          </article>
+          <article class="pilar reveal" style="--d:1">
+            <svg class="icono" viewBox="0 0 48 48" aria-hidden="true"><path pathLength="1" d="M8 30c0-10 7-18 16-18s16 8 16 18zM6 30h36v4a4 4 0 0 1-4 4H10a4 4 0 0 1-4-4zM16 22l4 4M24 18v6M32 22l-4 4"/></svg>
+            <h3>Característica</h3>
+            <p>Descripción breve de esta característica del lugar.</p>
+          </article>
+          <article class="pilar reveal" style="--d:2">
+            <svg class="icono" viewBox="0 0 48 48" aria-hidden="true"><path pathLength="1" d="M24 40s-14-8-14-19a8 8 0 0 1 14-5 8 8 0 0 1 14 5c0 11-14 19-14 19z"/></svg>
+            <h3>Característica</h3>
+            <p>Descripción breve de esta característica del lugar.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MENÚ (pizarra) ============ -->
+    <section id="menu" class="section section-menu" aria-labelledby="menu-titulo">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow reveal">La pizarra</p>
+          <h2 id="menu-titulo" class="split">Menú</h2>
+        </header>
+
+        <div class="pizarra reveal zoom" data-tabs>
+          <div class="tabs-list" role="tablist" aria-label="Categorías del menú">
+            <span class="tab-indicator" aria-hidden="true"></span>
+            <button class="tab" role="tab" id="tab-1" aria-controls="panel-1" aria-selected="true">Categoría 1</button>
+            <button class="tab" role="tab" id="tab-2" aria-controls="panel-2" aria-selected="false" tabindex="-1">Categoría 2</button>
+            <button class="tab" role="tab" id="tab-3" aria-controls="panel-3" aria-selected="false" tabindex="-1">Categoría 3</button>
+            <button class="tab" role="tab" id="tab-4" aria-controls="panel-4" aria-selected="false" tabindex="-1">Categoría 4</button>
+          </div>
+
+          <div class="tab-panel" id="panel-1" role="tabpanel" aria-labelledby="tab-1" tabindex="0">
+            <ul class="platos">
+              <li class="plato"><span class="plato-nombre">Nombre del producto</span><span class="plato-precio">$ 000</span><span class="plato-desc">Descripción breve.</span></li>
+              <li class="plato"><span class="plato-nombre">Nombre del producto</span><span class="plato-precio">$ 000</span><span class="plato-desc">Descripción breve.</span></li>
+              <li class="plato"><span class="plato-nombre">Nombre del producto</span><span class="plato-precio">$ 000</span><span class="plato-desc">Descripción breve.</span></li>
+              <li class="plato"><span class="plato-nombre">Nombre del producto</span><span class="plato-precio">$ 000</span><span class="plato-desc">Descripción breve.</span></li>
+              <li class="plato"><span class="plato-nombre">Nombre del producto</span><span class="plato-precio">$ 000</span><span class="plato-desc">Descripción breve.</span></li>
+              <li class="plato"><span class="plato-nombre">Nombre del producto</span><span class="plato-precio">$ 000</span><span class="plato-desc">Descripción breve.</span></li>
+            </ul>
+          </div>
+          <div class="tab-panel" id="panel-2" role="tabpanel" aria-labelledby="tab-2" tabindex="0">
+            <ul class="platos">
+              <li class="plato"><span class="plato-nombre">Nombre del producto</span><span class="plato-precio">$ 000</span><span class="plato-desc">Descripción breve.</span></li>
+              <li class="plato"><span class="plato-nombre">Nombre del producto</span><span class="plato-precio">$ 000</span><span class="plato-desc">Descripción breve.</span></li>
+              <li class="plato"><span class="plato-nombre">Nombre del producto</span><span class="plato-precio">$ 000</span><span class="plato-desc">Descripción breve.</span></li>
+              <li class="plato"><span class="plato-nombre">Nombre del producto</span><span class="plato-precio">$ 000</span><span class="plato-desc">Descripción breve.</span></li>
+            </ul>
+          </div>
+          <div class="tab-panel" id="panel-3" role="tabpanel" aria-labelledby="tab-3" tabindex="0">
+            <ul class="platos">
+              <li class="plato"><span class="plato-nombre">Nombre del producto</span><span class="plato-precio">$ 000</span><span class="plato-desc">Descripción breve.</span></li>
+              <li class="plato"><span class="plato-nombre">Nombre del producto</span><span class="plato-precio">$ 000</span><span class="plato-desc">Descripción breve.</span></li>
+              <li class="plato"><span class="plato-nombre">Nombre del producto</span><span class="plato-precio">$ 000</span><span class="plato-desc">Descripción breve.</span></li>
+              <li class="plato"><span class="plato-nombre">Nombre del producto</span><span class="plato-precio">$ 000</span><span class="plato-desc">Descripción breve.</span></li>
+              <li class="plato"><span class="plato-nombre">Nombre del producto</span><span class="plato-precio">$ 000</span><span class="plato-desc">Descripción breve.</span></li>
+            </ul>
+          </div>
+          <div class="tab-panel" id="panel-4" role="tabpanel" aria-labelledby="tab-4" tabindex="0">
+            <ul class="platos">
+              <li class="plato"><span class="plato-nombre">Nombre del producto</span><span class="plato-precio">$ 000</span><span class="plato-desc">Descripción breve.</span></li>
+              <li class="plato"><span class="plato-nombre">Nombre del producto</span><span class="plato-precio">$ 000</span><span class="plato-desc">Descripción breve.</span></li>
+              <li class="plato"><span class="plato-nombre">Nombre del producto</span><span class="plato-precio">$ 000</span><span class="plato-desc">Descripción breve.</span></li>
+            </ul>
+          </div>
+          <p class="pizarra-nota">Nota escrita a mano en la pizarra ✎</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GALERÍA en cinta ============ -->
+    <section class="galeria-cinta marquee" aria-label="Galería de fotos">
+      <div class="marquee-track">
+        <div class="ph foto f-a">Foto</div><div class="ph foto f-b">Foto</div><div class="ph foto f-c">Foto</div><div class="ph foto f-a">Foto</div><div class="ph foto f-b">Foto</div>
+        <div class="ph foto f-a" aria-hidden="true">Foto</div><div class="ph foto f-b" aria-hidden="true">Foto</div><div class="ph foto f-c" aria-hidden="true">Foto</div><div class="ph foto f-a" aria-hidden="true">Foto</div><div class="ph foto f-b" aria-hidden="true">Foto</div>
+      </div>
+    </section>
+
+    <!-- ============ HORARIOS (ticket) ============ -->
+    <section id="horarios" class="section section-horarios" aria-labelledby="horarios-titulo">
+      <div class="container horarios-grid">
+        <div>
+          <p class="eyebrow reveal">Cuándo venir</p>
+          <h2 id="horarios-titulo" class="split">Horarios</h2>
+          <p class="reveal" style="--d:2">Texto breve sobre los horarios o la temporada.</p>
+        </div>
+        <div class="ticket reveal from-right" style="--d:1">
+          <p class="ticket-titulo">Nombre del local</p>
+          <ul>
+            <li><span>Día</span><span>00:00 – 00:00</span></li>
+            <li><span>Día</span><span>00:00 – 00:00</span></li>
+            <li><span>Día</span><span>00:00 – 00:00</span></li>
+            <li><span>Día</span><span>Cerrado</span></li>
+          </ul>
+          <p class="ticket-pie">¡Gracias por venir!</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACTO ============ -->
+    <section id="contacto" class="section section-contacto" aria-labelledby="contacto-titulo">
+      <div class="container contacto-grid">
+        <div>
+          <p class="eyebrow reveal">Contacto</p>
+          <h2 id="contacto-titulo" class="split">Pasá a visitarnos</h2>
+          <dl class="datos">
+            <div class="reveal" style="--d:1"><dt>Dirección</dt><dd>Calle y número, Ciudad</dd></div>
+            <div class="reveal" style="--d:2"><dt>Teléfono</dt><dd>000 000 000</dd></div>
+            <div class="reveal" style="--d:3"><dt>Redes</dt><dd>@usuario</dd></div>
+          </dl>
+        </div>
+        <div class="mapa-ph reveal zoom" style="--d:2" role="img" aria-label="Mapa de ejemplo">
+          <svg viewBox="0 0 400 320" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <rect width="400" height="320" fill="#efe4d2"/>
+            <path d="M-10 70 L410 110 M-10 210 L410 180 M120 -10 L150 330 M300 -10 L270 330" stroke="#fff" stroke-width="16" fill="none"/>
+            <rect x="170" y="125" width="80" height="45" rx="8" fill="#7a9a7e" opacity=".35"/>
+            <circle cx="60" cy="270" r="30" fill="#c86b4a" opacity=".18"/>
+          </svg>
+          <span class="pin-onda"></span>
+          <svg class="pin" viewBox="0 0 24 24" aria-hidden="true"><path fill="#3b2418" d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-logo">Nombre del local</p>
+      <p class="footer-copy">© <span data-year>2026</span> · Plantilla de ejemplo</p>
+    </div>
+  </footer>
+
+  <a class="volver" href="../../index.html#plantillas"><span aria-hidden="true">←</span> Ver todas las plantillas</a>
+</body>
+</html>

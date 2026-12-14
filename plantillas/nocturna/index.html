@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es-UY" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <script>document.documentElement.className = "js" + (matchMedia("(prefers-reduced-motion: reduce)").matches ? "" : " anim");</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Plantilla Nocturna · Ejemplo</title>
+  <meta name="description" content="Plantilla de ejemplo para un local gastronómico: estilo nocturno de bosque.">
+  <meta name="theme-color" content="#0f1814">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/base.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="../assets/motion.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <svg width="0" height="0" class="visually-hidden" aria-hidden="true" focusable="false">
+    <symbol id="pino" viewBox="0 0 60 120">
+      <polygon points="30,0 45,30 38,30 52,58 42,58 58,90 34,90 34,120 26,120 26,90 2,90 18,58 8,58 22,30 15,30"/>
+    </symbol>
+    <symbol id="libro" viewBox="0 0 64 64">
+      <path d="M32 18c-6-5-15-6-26-5v36c11-1 20 0 26 5 6-5 15-6 26-5V13c-11-1-20 0-26 5z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M32 18v36" stroke="currentColor" stroke-width="3"/>
+      <path d="M32 4c3 4 5 6 5 9a5 5 0 0 1-10 0c0-3 2-5 5-9z" fill="currentColor"/>
+    </symbol>
+    <symbol id="estrella" viewBox="0 0 20 20">
+      <path d="M10 0l2.4 7.6L20 10l-7.6 2.4L10 20l-2.4-7.6L0 10l7.6-2.4z"/>
+    </symbol>
+  </svg>
+
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#inicio">
+        <svg class="logo-icon" aria-hidden="true"><use href="#libro"/></svg>
+        <span class="logo-text">
+          <span class="logo-name">Nombre del local</span>
+          <span class="logo-sub">Tipo de local · Ciudad</span>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-principal">
+        <span aria-hidden="true"></span>
+        <span class="visually-hidden">Abrir menú de navegación</span>
+      </button>
+      <nav id="nav-principal" class="nav" aria-label="Principal">
+        <ul>
+          <li><a href="#menu">Menú</a></li>
+          <li><a href="#el-lugar">El lugar</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- ============ PORTADA ============ -->
+    <section id="inicio" class="hero" aria-labelledby="hero-titulo">
+      <div class="cielo" aria-hidden="true" data-parallax="0.15">
+        <span class="luna"></span>
+        <svg class="star" style="--x:8%;--y:14%;--s:14px;--t:0s"><use href="#estrella"/></svg>
+        <svg class="star" style="--x:22%;--y:30%;--s:9px;--t:.8s"><use href="#estrella"/></svg>
+        <svg class="star" style="--x:35%;--y:10%;--s:11px;--t:1.6s"><use href="#estrella"/></svg>
+        <svg class="star" style="--x:48%;--y:24%;--s:7px;--t:2.2s"><use href="#estrella"/></svg>
+        <svg class="star" style="--x:62%;--y:8%;--s:10px;--t:.4s"><use href="#estrella"/></svg>
+        <svg class="star" style="--x:70%;--y:34%;--s:8px;--t:3s"><use href="#estrella"/></svg>
+        <svg class="star" style="--x:92%;--y:22%;--s:12px;--t:1.2s"><use href="#estrella"/></svg>
+        <svg class="star" style="--x:15%;--y:44%;--s:6px;--t:2.6s"><use href="#estrella"/></svg>
+      </div>
+
+      <div class="container hero-content">
+        <p class="eyebrow reveal">Tipo de local · Ciudad</p>
+        <h1 id="hero-titulo" class="split">Nombre del local</h1>
+        <p class="hero-lead reveal" style="--d:3">Una frase corta que presente el lugar y lo que lo hace especial.</p>
+        <div class="hero-actions reveal" style="--d:4">
+          <a class="btn btn-primary" href="#menu">Ver el menú</a>
+          <a class="btn btn-ghost" href="#contacto">Contacto</a>
+        </div>
+      </div>
+
+      <div class="bosque" aria-hidden="true">
+        <svg class="capa capa-1" data-parallax="0.08" viewBox="0 0 1440 260" preserveAspectRatio="xMidYMax slice">
+          <use href="#pino" x="20" y="90" width="70" height="140"/>
+          <use href="#pino" x="120" y="60" width="85" height="170"/>
+          <use href="#pino" x="260" y="100" width="65" height="130"/>
+          <use href="#pino" x="380" y="70" width="80" height="160"/>
+          <use href="#pino" x="520" y="110" width="60" height="120"/>
+          <use href="#pino" x="860" y="100" width="65" height="130"/>
+          <use href="#pino" x="980" y="60" width="85" height="170"/>
+          <use href="#pino" x="1110" y="95" width="70" height="140"/>
+          <use href="#pino" x="1230" y="70" width="80" height="160"/>
+          <use href="#pino" x="1350" y="105" width="62" height="124"/>
+        </svg>
+        <svg class="capa capa-2" data-parallax="0.04" viewBox="0 0 1440 260" preserveAspectRatio="xMidYMax slice">
+          <use href="#pino" x="-10" y="70" width="80" height="160"/>
+          <use href="#pino" x="60" y="40" width="95" height="190"/>
+          <use href="#pino" x="170" y="80" width="75" height="150"/>
+          <use href="#pino" x="250" y="50" width="90" height="180"/>
+          <use href="#pino" x="350" y="90" width="70" height="140"/>
+          <use href="#pino" x="560" y="70" width="80" height="160"/>
+          <use href="#pino" x="700" y="95" width="68" height="136"/>
+          <use href="#pino" x="840" y="60" width="86" height="172"/>
+          <use href="#pino" x="1000" y="90" width="70" height="140"/>
+          <use href="#pino" x="1080" y="40" width="95" height="190"/>
+          <use href="#pino" x="1180" y="70" width="80" height="160"/>
+          <use href="#pino" x="1260" y="45" width="92" height="185"/>
+          <use href="#pino" x="1355" y="80" width="78" height="155"/>
+        </svg>
+        <svg class="capa capa-3" viewBox="0 0 1440 260" preserveAspectRatio="xMidYMax slice">
+          <use href="#pino" x="-30" y="20" width="120" height="240"/>
+          <use href="#pino" x="90" y="80" width="85" height="170"/>
+          <use href="#pino" x="620" y="110" width="70" height="140"/>
+          <use href="#pino" x="760" y="90" width="80" height="160"/>
+          <use href="#pino" x="1180" y="60" width="100" height="200"/>
+          <use href="#pino" x="1290" y="10" width="125" height="250"/>
+        </svg>
+        <div class="chispas">
+          <span style="--x:12%;--t:0s;--v:7s"></span>
+          <span style="--x:20%;--t:2.4s;--v:9s"></span>
+          <span style="--x:31%;--t:1.1s;--v:8s"></span>
+          <span style="--x:44%;--t:3.6s;--v:10s"></span>
+          <span style="--x:53%;--t:.6s;--v:7.5s"></span>
+          <span style="--x:61%;--t:4.2s;--v:9.5s"></span>
+          <span style="--x:72%;--t:1.8s;--v:8.5s"></span>
+          <span style="--x:83%;--t:3s;--v:7s"></span>
+          <span style="--x:90%;--t:5s;--v:11s"></span>
+        </div>
+        <div class="suelo"></div>
+      </div>
+
+      <span class="scroll-hint" aria-hidden="true"></span>
+    </section>
+
+    <!-- ============ MENÚ ============ -->
+    <section id="menu" class="section section-menu" aria-labelledby="menu-titulo">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow reveal">El libro de recetas</p>
+          <h2 id="menu-titulo" class="split">Menú</h2>
+          <p class="section-lead reveal" style="--d:2">Texto breve sobre el menú.</p>
+        </header>
+
+        <div class="libro reveal zoom" data-tabs>
+          <div class="tabs-list" role="tablist" aria-label="Categorías del menú">
+            <span class="tab-indicator" aria-hidden="true"></span>
+            <button class="tab" role="tab" id="tab-1" aria-controls="panel-1" aria-selected="true">Capítulo I</button>
+            <button class="tab" role="tab" id="tab-2" aria-controls="panel-2" aria-selected="false" tabindex="-1">Capítulo II</button>
+            <button class="tab" role="tab" id="tab-3" aria-controls="panel-3" aria-selected="false" tabindex="-1">Capítulo III</button>
+            <button class="tab" role="tab" id="tab-4" aria-controls="panel-4" aria-selected="false" tabindex="-1">Capítulo IV</button>
+          </div>
+
+          <div class="tab-panel pagina" id="panel-1" role="tabpanel" aria-labelledby="tab-1" tabindex="0">
+            <h3>Categoría 1</h3>
+            <ul class="platos">
+              <li class="plato"><div class="plato-linea"><span class="plato-nombre">Nombre del plato</span><span class="plato-precio">$ 000</span></div><p class="plato-desc">Descripción breve del plato.</p></li>
+              <li class="plato"><div class="plato-linea"><span class="plato-nombre">Nombre del plato</span><span class="plato-precio">$ 000</span></div><p class="plato-desc">Descripción breve del plato.</p></li>
+              <li class="plato"><div class="plato-linea"><span class="plato-nombre">Nombre del plato</span><span class="plato-precio">$ 000</span></div><p class="plato-desc">Descripción breve del plato.</p></li>
+              <li class="plato"><div class="plato-linea"><span class="plato-nombre">Nombre del plato</span><span class="plato-precio">$ 000</span></div><p class="plato-desc">Descripción breve del plato.</p></li>
+            </ul>
+          </div>
+          <div class="tab-panel pagina" id="panel-2" role="tabpanel" aria-labelledby="tab-2" tabindex="0">
+            <h3>Categoría 2</h3>
+            <ul class="platos">
+              <li class="plato"><div class="plato-linea"><span class="plato-nombre">Nombre del plato</span><span class="plato-precio">$ 000</span></div><p class="plato-desc">Descripción breve del plato.</p></li>
+              <li class="plato"><div class="plato-linea"><span class="plato-nombre">Nombre del plato</span><span class="plato-precio">$ 000</span></div><p class="plato-desc">Descripción breve del plato.</p></li>
+              <li class="plato"><div class="plato-linea"><span class="plato-nombre">Nombre del plato</span><span class="plato-precio">$ 000</span></div><p class="plato-desc">Descripción breve del plato.</p></li>
+            </ul>
+          </div>
+          <div class="tab-panel pagina" id="panel-3" role="tabpanel" aria-labelledby="tab-3" tabindex="0">
+            <h3>Categoría 3</h3>
+            <ul class="platos">
+              <li class="plato"><div class="plato-linea"><span class="plato-nombre">Nombre del plato</span><span class="plato-precio">$ 000</span></div><p class="plato-desc">Descripción breve del plato.</p></li>
+              <li class="plato"><div class="plato-linea"><span class="plato-nombre">Nombre del plato</span><span class="plato-precio">$ 000</span></div><p class="plato-desc">Descripción breve del plato.</p></li>
+              <li class="plato"><div class="plato-linea"><span class="plato-nombre">Nombre del plato</span><span class="plato-precio">$ 000</span></div><p class="plato-desc">Descripción breve del plato.</p></li>
+              <li class="plato"><div class="plato-linea"><span class="plato-nombre">Nombre del plato</span><span class="plato-precio">$ 000</span></div><p class="plato-desc">Descripción breve del plato.</p></li>
+            </ul>
+          </div>
+          <div class="tab-panel pagina" id="panel-4" role="tabpanel" aria-labelledby="tab-4" tabindex="0">
+            <h3>Categoría 4</h3>
+            <ul class="platos">
+              <li class="plato"><div class="plato-linea"><span class="plato-nombre">Nombre del plato</span><span class="plato-precio">$ 000</span></div><p class="plato-desc">Descripción breve del plato.</p></li>
+              <li class="plato"><div class="plato-linea"><span class="plato-nombre">Nombre del plato</span><span class="plato-precio">$ 000</span></div><p class="plato-desc">Descripción breve del plato.</p></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EL LUGAR ============ -->
+    <section id="el-lugar" class="section section-lugar" aria-labelledby="lugar-titulo">
+      <div class="container lugar-grid">
+        <div>
+          <p class="eyebrow reveal">El lugar</p>
+          <h2 id="lugar-titulo" class="split">Título de la sección</h2>
+          <p class="reveal" style="--d:2">Texto de presentación del lugar: su historia, el ambiente y lo que lo hace distinto.</p>
+          <p class="reveal" style="--d:3">Un segundo párrafo para contar algo más sobre la propuesta.</p>
+          <ul class="rasgos">
+            <li class="reveal" style="--d:3">Característica</li>
+            <li class="reveal" style="--d:4">Característica</li>
+            <li class="reveal" style="--d:5">Característica</li>
+            <li class="reveal" style="--d:6">Característica</li>
+          </ul>
+        </div>
+        <div class="resenas">
+          <figure class="resena reveal from-right" style="--d:1">
+            <blockquote><p>“Reseña de un cliente sobre la experiencia en el lugar.”</p></blockquote>
+            <figcaption>Nombre</figcaption>
+          </figure>
+          <figure class="resena reveal from-right" style="--d:3">
+            <blockquote><p>“Reseña de un cliente sobre la comida.”</p></blockquote>
+            <figcaption>Nombre</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GALERÍA ============ -->
+    <section id="galeria" class="section section-galeria" aria-labelledby="galeria-titulo">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow reveal">Galería</p>
+          <h2 id="galeria-titulo" class="split">Fotos del lugar</h2>
+        </header>
+        <div class="galeria">
+          <div class="ph g1 reveal zoom" style="--d:0">Foto</div>
+          <div class="ph g2 reveal zoom" style="--d:1">Foto</div>
+          <div class="ph g3 reveal zoom" style="--d:2">Foto</div>
+          <div class="ph g4 reveal zoom" style="--d:3">Foto</div>
+          <div class="ph g5 reveal zoom" style="--d:4">Foto</div>
+          <div class="ph g6 reveal zoom" style="--d:5">Foto</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACTO ============ -->
+    <section id="contacto" class="section section-contacto" aria-labelledby="contacto-titulo">
+      <div class="container contacto-grid">
+        <div>
+          <p class="eyebrow reveal">Contacto</p>
+          <h2 id="contacto-titulo" class="split">Dónde encontrarnos</h2>
+          <dl class="datos">
+            <div class="reveal" style="--d:1"><dt>Dirección</dt><dd>Calle y número, Ciudad</dd></div>
+            <div class="reveal" style="--d:2"><dt>Teléfono</dt><dd>000 000 000</dd></div>
+            <div class="reveal" style="--d:3"><dt>Horarios</dt><dd>Días · 00:00 – 00:00</dd></div>
+            <div class="reveal" style="--d:4"><dt>Redes</dt><dd>@usuario</dd></div>
+          </dl>
+        </div>
+        <div class="mapa-ph reveal from-right" style="--d:2" role="img" aria-label="Mapa de ejemplo">
+          <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <rect width="400" height="300" fill="#16251e"/>
+            <path d="M0 210 C 90 190 150 240 240 215 S 360 180 400 200" stroke="#2c4a3b" stroke-width="26" fill="none"/>
+            <path d="M-10 80 L410 120 M120 -10 L150 310 M290 -10 L260 310 M0 160 L400 150" stroke="#28392f" stroke-width="10" fill="none"/>
+            <path d="M-10 80 L410 120 M120 -10 L150 310 M290 -10 L260 310 M0 160 L400 150" stroke="#3a5244" stroke-width="2" stroke-dasharray="6 8" fill="none"/>
+            <g fill="#1f3329">
+              <use href="#pino" x="30" y="20" width="22" height="44"/>
+              <use href="#pino" x="55" y="30" width="18" height="36"/>
+              <use href="#pino" x="320" y="230" width="22" height="44"/>
+              <use href="#pino" x="345" y="240" width="18" height="36"/>
+              <use href="#pino" x="200" y="20" width="18" height="36"/>
+            </g>
+          </svg>
+          <span class="pin-onda"></span>
+          <svg class="pin" viewBox="0 0 24 24" aria-hidden="true"><path fill="#e8893a" d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+          <a class="btn btn-primary mapa-btn" href="#contacto">Cómo llegar</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-logo"><svg class="logo-icon" aria-hidden="true"><use href="#libro"/></svg> Nombre del local</p>
+      <p class="footer-copy">© <span data-year>2026</span> · Plantilla de ejemplo</p>
+    </div>
+  </footer>
+
+  <a class="volver" href="../../index.html#plantillas"><span aria-hidden="true">←</span> Ver todas las plantillas</a>
+</body>
+</html>
